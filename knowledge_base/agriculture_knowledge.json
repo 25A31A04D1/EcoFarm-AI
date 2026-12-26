@@ -1,0 +1,80 @@
+{
+  "project": "EcoFarm AI",
+  "version": "2.0",
+  "knowledge_base": [
+    {
+      "id": "KB001",
+      "topic": "Organic Farming",
+      "keywords": ["organic farming", "compost", "crop rotation","సేంద్రియ వ్యవసాయం",
+    "సేంద్రీయ వ్యవసాయం",
+    "కంపోస్ట్"],
+      "information": [
+        "Organic farming focuses on natural nutrient cycles and biodiversity.",
+        "Compost, crop residues and animal manure can help recycle nutrients.",
+        "Crop rotation and mixed cropping are important organic farming practices.",
+        "Organic farming practices should be selected according to local soil and climate conditions."
+      ],
+      "source": "ICAR - Indian Farming, December 2025",
+      "source_url": "https://icar.gov.in/sites/default/files/2025-11/December_2025%20Indian%20Farming.pdf"
+    },
+    {
+      "id": "KB002",
+      "topic": "Soil Health",
+      "keywords": ["soil health", "soil fertility", "soil testing","నేల ఆరోగ్యం",
+    "నేల సారవంతం",
+    "మట్టి పరీక్ష"],
+      "information": [
+        "Healthy soil supports sustainable crop production.",
+        "Soil testing helps understand soil nutrient status.",
+        "Balanced nutrient management supports soil health.",
+        "Organic matter and crop residue management are important for maintaining soil quality."
+      ],
+      "source": "ICAR - Natural Resource Management Division",
+      "source_url": "https://icar.org.in/en/natural-resource-management-division"
+    },
+    {
+      "id": "KB003",
+      "topic": "Water Conservation",
+      "keywords": ["water conservation", "irrigation", "water management","నీటి సంరక్షణ",
+    "నీటి నిర్వహణ",
+    "సాగునీరు"],
+      "information": [
+        "Efficient irrigation helps improve agricultural water-use efficiency.",
+        "Rainwater harvesting can support water conservation.",
+        "Drip and sprinkler irrigation are methods of efficient water application.",
+        "Irrigation decisions should consider crop requirements and local conditions."
+      ],
+      "source": "ICAR - Natural Resource Management Division",
+      "source_url": "https://icar.org.in/en/natural-resource-management-division"
+    },
+    {
+      "id": "KB004",
+      "topic": "Integrated Pest Management",
+      "keywords": ["pest management", "integrated pest management", "crop pests","చీడపీడల నివారణ",
+    "పంట తెగుళ్లు",
+    "సహజ పురుగుల నియంత్రణ"],
+      "information": [
+        "Integrated Pest Management combines different approaches to manage crop pests.",
+        "Regular crop monitoring helps identify pest problems early.",
+        "Correct identification of pests is important before choosing a management method.",
+        "Uncertain pest or disease problems should be checked by an agricultural expert."
+      ],
+      "source": "ICAR - Natural Resource Management Division",
+      "source_url": "https://icar.org.in/en/natural-resource-management-division"
+    },
+    {
+      "id": "KB005",
+      "topic": "Sustainable Agriculture",
+      "keywords": ["sustainable agriculture", "climate resilience", "biodiversity","సుస్థిర వ్యవసాయం",
+    "పర్యావరణ వ్యవసాయం"],
+      "information": [
+        "Sustainable agriculture aims to conserve natural resources.",
+        "Soil health, water conservation and biodiversity are important parts of sustainable farming.",
+        "Crop diversification can support resilient farming systems.",
+        "Farming practices should be adapted to local environmental conditions."
+      ],
+      "source": "ICAR - Research Priorities",
+      "source_url": "https://icar.gov.in/index.php/hi/node/27141"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoFarm AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌱 EcoFarm AI</h1>
+        <p>Your AI Partner for Sustainable Farming</p>
+    </header>
+
+<nav class="navbar">
+    <a href="#home">Home</a>
+    <a href="#pest">Pest Management</a>
+    <a href="#soil">Soil Health</a>
+    <a href="#water">Water Management</a>
+    <a href="#learning">Learning Centre</a>
+</nav>
+
+<main id="home">
+        <section class="container">
+
+            <h2>Welcome, Farmer!</h2>
+
+            <p>Ask questions about organic and sustainable farming.</p>
+<label for="crop">Select your crop</label>
+<select id="crop">
+    <option value="">Choose your crop</option>
+    <option>Rice</option>
+    <option>Wheat</option>
+    <option>Maize</option>
+    <option>Cotton</option>
+    <option>Chilli</option>
+    <option>Tomato</option>
+    <option>Groundnut</option>
+    <option>Sugarcane</option>
+</select>
+            <label for="language">Select your language</label>
+
+            <select id="language">
+                <option>Telugu</option>
+                <option>English</option>
+                <option>Hindi</option>
+            </select>
+
+            <textarea
+                id="question"
+                placeholder="Enter your farming question...">
+            </textarea>
+
+            <button onclick="askAI()">
+                Ask EcoFarm AI 🌿
+            </button>
+<h3 id="pest">🌿 Organic Pest Management</h3>
+
+<label for="symptoms">Describe pest or disease symptoms</label>
+<textarea id="symptoms"
+placeholder="Example: Yellow spots on rice leaves..."></textarea>
+
+<label for="location">Enter your farming location</label>
+<input type="text" id="location"
+placeholder="Example: Kakinada, Andhra Pradesh">
+<h3 id="soil">🌾 Soil Health Assistant</h3>
+
+<label for="soilType">Select soil type</label>
+<select id="soilType">
+    <option value="">Choose soil type</option>
+    <option>Red soil</option>
+    <option>Black soil</option>
+    <option>Alluvial soil</option>
+    <option>Sandy soil</option>
+    <option>Clay soil</option>
+    <option>Loamy soil</option>
+    <option>Unknown</option>
+</select>
+
+<label for="soilPH">Soil pH (if known)</label>
+<input type="number" id="soilPH" placeholder="Example: 6.5" min="0" max="14" step="0.1">
+
+<label for="soilDetails">Soil test details (optional)</label>
+<textarea id="soilDetails" placeholder="Enter available soil test results..."></textarea>
+<h3 id="water">💧 Water Management Assistant</h3>
+
+<label for="waterSource">Select water source</label>
+<select id="waterSource">
+    <option value="">Choose water source</option>
+    <option>Borewell</option>
+    <option>Rainwater</option>
+    <option>Canal</option>
+    <option>River</option>
+    <option>Farm pond</option>
+    <option>Other</option>
+</select>
+
+<label for="irrigation">Select irrigation method</label>
+<select id="irrigation">
+    <option value="">Choose irrigation method</option>
+    <option>Drip irrigation</option>
+    <option>Sprinkler irrigation</option>
+    <option>Flood irrigation</option>
+    <option>Manual watering</option>
+    <option>Not sure</option>
+</select>
+
+<label for="waterProblem">Describe your water problem</label>
+<textarea id="waterProblem"
+placeholder="Example: Water is limited during summer..."></textarea> 
+<h3 id="learning">📚 Farmer Learning Centre</h3>
+
+<label for="learningTopic">Choose a learning topic</label>
+<select id="learningTopic">
+    <option value="">Choose a topic</option>
+    <option>Organic Farming Basics</option>
+    <option>Soil Conservation</option>
+    <option>Water Conservation</option>
+    <option>Composting</option>
+    <option>Crop Rotation</option>
+    <option>Integrated Pest Management</option>
+</select>
+
+<button onclick="learnTopic()">Start Learning 📖</button>
+
+<div id="learningResult">
+    Your farming lesson will appear here.
+</div>          
+            <div id="result">
+                Your AI response will appear here.
+            </div>
+
+            <p class="note">
+                Experimental prototype. Verify farming
+                decisions with an agricultural expert.
+            </p>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+<footer class="footer">
+    <h3>🌱 EcoFarm AI</h3>
+    <p>AI-powered Sustainable Agriculture Assistant</p>
+    <p>Building a greener future through responsible farming.</p>
+    <p>© 2026 EcoFarm AI | Student Project Prototype</p>
+</footer>
+</body>
+</html>
